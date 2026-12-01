@@ -291,7 +291,7 @@ function mountPinDivHtml(state, htmlState) {
     const isDesktop = verifyIfDesktop();
 
     let html = '<a id="modal' + state.acronym + '">' +
-        '<div title="State: ' + state.name + '" class="pin" data-id="' + state.id + '" id="pin' + state.acronym + '"></div></a>';
+        '<div title="Estado: ' + state.name + '" class="pin" data-id="' + state.id + '" id="pin' + state.acronym + '"></div></a>';
 
     if (isDesktop) {
         htmlState.insertAdjacentHTML("afterend", html);
@@ -300,7 +300,7 @@ function mountPinDivHtml(state, htmlState) {
         let pinModal = 'data-toggle="modal" data-target="#modalMapaMobile' + state.acronym + '"';
 
         let mobileHtml = '<a id="modal' + state.acronym + '" ' + pinModal + '>' +
-            '<div title="State: ' + state.name + '" class="pin" data-id="' + state.id + '" id="pin' + state.acronym + '"></div></a>';
+            '<div title="Estado: ' + state.name + '" class="pin" data-id="' + state.id + '" id="pin' + state.acronym + '"></div></a>';
 
         htmlState.insertAdjacentHTML("afterend", mobileHtml);
     }
@@ -386,7 +386,7 @@ function mountModal(state, htmlState) {
         '<div class="modal-dialog">' +
         '<div class="modal-content">' +
         '<div class="modal-header">' +
-        '<h5 class="modal-title" id="modalMapaMobileLabel">State: ' + state.name + '</h5>' +
+        '<h5 class="modal-title" id="modalMapaMobileLabel">Estado: ' + state.name + '</h5>' +
         '<button type="button" class="close" data-dismiss="modal" aria-label="Close">' +
         '<span aria-hidden="true">&times;</span>' +
         '</button>' +
