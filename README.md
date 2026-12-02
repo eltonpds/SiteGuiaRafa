@@ -39,11 +39,11 @@ generate the minified version.
 - Bootstrap, Jquery and Popper
 
 ### Animations JS:
-Neste arquivo contém os códigos responsável para as seguintes funções:
-- Manipular o tempo da rolagem de tela (ScrollSpy)
-- Verificar se o dispositivo é mobile ou Desktop e definir o formato e forma de carregamento do mosaico na seção Artesanato
-- Código do botão para Rolar para o Topo do site
-- Código para remover links ativos e mostrar itens do mosaico
+This file contains the code responsible for the following functions:
+- Managing the timing of page scrolling (ScrollSpy)
+- Detecting whether the device is mobile or desktop, and determining the layout and loading method for the mosaic in the "Crafts" (Artesanato) section
+- Code for the "Scroll to Top" button
+- Code for removing active links and displaying mosaic items
 
 ### Brasil Map JS: 
 This code is used to populate the map of Brazil with pins representing each visited state, 
