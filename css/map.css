@@ -93,6 +93,9 @@ video,
 }
 
 @media only screen and (min-width: 360px) {
+    #no-state-selected{
+        display: none;
+    }
     .pin {
         width: 15px;
         height: 15px;
@@ -145,70 +148,6 @@ video,
     }
 }
 
-@media only screen and (min-width: 385px) {
-    .pin {
-        width: 15px;
-        height: 15px;
-    }
-
-    .pin::after {
-        top: 4px;
-        left: 4px;
-        width: 5px;
-        height: 5px;
-    }
-
-    #pinPA {
-        top: 3rem;
-        left: 15rem;
-    }
-
-    #pinCE {
-        top: 3.8rem;
-        left: 20rem;
-    }
-
-    #pinRN {
-        top: 5rem;
-        left: 21.3rem;
-    }
-
-    #pinPB {
-        top: 5.7rem;
-        left: 22rem;
-    }
-
-    #pinPE {
-        top: 6.5rem;
-        left: 20.7rem;
-    }
-
-    #pinAL {
-        top: 7.3rem;
-        left: 21.8rem;
-    }
-
-    #pinBA {
-        top: 8.8rem;
-        left: 20.5rem;
-    }
-
-    #pinMG {
-        top: 12.5rem;
-        left: 17rem;
-    }
-
-    #pinRJ {
-        top: 14.7rem;
-        left: 18rem;
-    }
-
-    #pinRS {
-        top: 19.3rem;
-        left: 12.3rem;
-    }
-}
-
 @media only screen and (min-width: 375px) {
     .pin {
         width: 15px;
@@ -223,57 +162,48 @@ video,
     }
 
     #pinPA {
-        top: 2.7rem;
-        left: 14.5rem;
+        top: 2.5rem;
+        left: 13rem;
     }
-
     #pinCE {
         top: 3.8rem;
-        left: 19.5rem;
-    }
-
-    #pinRN {
-        top: 4.8rem;
-        left: 20.8rem;
-    }
-
-    #pinPB {
-        top: 5.5rem;
-        left: 21.5rem;
-    }
-
-    #pinPE {
-        top: 6.2rem;
-        left: 20.2rem;
-    }
-
-    #pinAL {
-        top: 7rem;
-        left: 21rem;
-    }
-
-    #pinBA {
-        top: 8.5rem;
-        left: 19.7rem;
-    }
-
-    #pinMG {
-        top: 12.5rem;
-        left: 17rem;
-    }
-
-    #pinRJ {
-        top: 14.2rem;
         left: 17.5rem;
     }
-
+    #pinRN {
+        top: 4rem;
+        left: 18.5rem;
+    }
+    #pinPB {
+        top: 4.8rem;
+        left: 19.3rem;
+    }
+    #pinPE {
+        top: 5.5rem;
+        left: 18rem;
+    }
+    #pinAL {
+        top: 6.2rem;
+        left: 19rem;
+    }
+    #pinBA {
+        top: 7.5rem;
+        left: 17.8rem;
+    }
+    #pinMG {
+        top: 11rem;
+        left: 15rem;
+    }
+    #pinRJ {
+        top: 12.5rem;
+        left: 16rem;
+    }
     #pinRS {
-        top: 18.5rem;
-        left: 12rem;
+        top: 17rem;
+        left: 11rem;
     }
 }
 
-@media only screen and (min-width: 390px) {
+@media only screen and (min-width: 384px) {
     .pin {
         width: 15px;
         height: 15px;
@@ -285,58 +215,139 @@ video,
         width: 5px;
         height: 5px;
     }
-
-    #pinPA {
-        top: 3rem;
-        left: 15rem;
-    }
-
     #pinCE {
-        top: 4rem;
-        left: 20.5rem;
+        top: 3.8rem;
+        left: 18rem;
     }
-
     #pinRN {
-        top: 5rem;
-        left: 21.7rem;
+        top: 4.3rem;
+        left: 19rem;
     }
-
     #pinPB {
-        top: 5.7rem;
-        left: 22.5rem;
+        top: 4.8rem;
+        left: 20rem;
     }
-
     #pinPE {
-        top: 6.5rem;
-        left: 21rem;
+        top: 5.7rem;
+        left: 18.5rem;
     }
-
     #pinAL {
-        top: 7.3rem;
-        left: 22.2rem;
+        top: 6.5rem;
+        left: 19.5rem;
     }
-
     #pinBA {
-        top: 9rem;
-        left: 21rem;
-    }
-
-    #pinMG {
-        top: 13rem;
-        left: 17.5rem;
-    }
-
-    #pinRJ {
-        top: 15em;
+        top: 7.7rem;
         left: 18.3rem;
     }
-
+    #pinRJ {
+        top: 13rem;
+        left: 16rem;
+    }
     #pinRS {
-        top: 19.5rem;
-        left: 12.8rem;
+        top: 17rem;
+        left: 11rem;
     }
 }
 
+@media only screen and (min-width: 385px) {
+    .pin {
+        width: 15px;
+        height: 15px;
+    }
+
+    .pin::after {
+        top: 4px;
+        left: 4px;
+        width: 5px;
+        height: 5px;
+    }
+    #pinCE {
+        top: 3.8rem;
+        left: 18rem;
+    }
+    #pinRN {
+        top: 4.3rem;
+        left: 19rem;
+    }
+    #pinPB {
+        top: 4.8rem;
+        left: 20rem;
+    }
+    #pinPE {
+        top: 5.7rem;
+        left: 18.5rem;
+    }
+    #pinAL {
+        top: 6.5rem;
+        left: 19.5rem;
+    }
+    #pinBA {
+        top: 7.7rem;
+        left: 18.3rem;
+    }
+    #pinRJ {
+        top: 13rem;
+        left: 16rem;
+    }
+    #pinRS {
+        top: 17rem;
+        left: 11rem;
+    }
+}
+
+@media only screen and (min-width: 390px) {
+    .pin {
+        width: 15px;
+        height: 15px;
+    }
+    .pin::after {
+        top: 4px;
+        left: 4px;
+        width: 5px;
+        height: 5px;
+    }
+
+    #pinPA {
+        top: 2.5rem;
+        left: 13.5rem;
+    }
+    #pinCE {
+        top: 3.8rem;
+        left: 18rem;
+    }
+    #pinRN {
+        top: 4rem;
+        left: 19.5rem;
+    }
+    #pinPB {
+        top: 5rem;
+        left: 20rem;
+    }
+    #pinPE {
+        top: 5.8rem;
+        left: 19rem;
+    }
+    #pinAL {
+        top: 6.5rem;
+        left: 19.8rem;
+    }
+    #pinBA {
+        top: 7.5rem;
+        left: 17.8rem;
+    }
+    #pinMG {
+        top: 11rem;
+        left: 15.5rem;
+    }
+    #pinRJ {
+        top: 13.2rem;
+        left: 16.5rem;
+    }
+    #pinRS {
+        top: 17.5rem;
+        left: 11.5rem;
+    }
+}
 @media only screen and (min-width: 412px) {
     .pin {
         width: 15px;
